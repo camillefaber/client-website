@@ -1,0 +1,275 @@
+
+.margin-top{
+    background-color: #FFCFF8;
+}
+h1{
+    font-family: "Italianno", cursive;
+    font-size: 100px;
+    margin-left: 20px;
+    color: #C66BB9
+}
+body{
+    background-color: #ffff;
+    margin: 20px
+}
+img{
+        width: 100%;
+        height: auto;
+    }
+    header{
+        display: flex;
+        justify-content: space-between;
+        background-color: #ffff;
+        margin: 0;
+    }
+    .logo{
+        width: 10rem;
+        height: auto;
+        margin-left: 20px
+    }
+    .top-pink{
+        height: 60px;
+        background-color: #f8c8f3;
+    }
+.name{
+    display: flex;
+}
+.cart-items{
+    display: flex;
+    align-items: center;
+    padding: 3rem;
+}
+.cart{
+    width: 3rem;
+    height: auto;
+    display: flex;
+    justify-self: flex-end;
+    align-items: center;
+    margin-right: 3rem;
+    justify-content: center;
+}
+.hamburger{
+    width:4rem;
+    height: auto;
+    display: flex;
+    justify-self: flex-end;
+    align-items: center;
+    margin-right: 20px;
+}
+.image{
+    position: relative;
+}
+.image img{
+    border: 4px solid #FFCFF8;
+}
+.flex-container2{
+    height: 37;
+    width: calc(100% + 8px);
+    bottom: 4px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    position: absolute;
+   background-color: #f8c8f39d ;
+}
+nav a{
+    color: #ffff;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-weight: 200;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.custom-img{
+    background-image: url(images/customimg.png);
+    background-size: 102%;
+    text-align: center;
+    padding: 5rem 0rem;
+    border: 2rem solid #f8c8f3;
+    width: calc(100% - 4rem + 8px);
+    
+}
+h3{ 
+    font-family: "Italianno", cursive;
+    font-size: 100px;
+    color: #ffff; 
+    display: flex;
+    z-index: 2;
+    justify-content: center;
+    align-items: center;
+}
+h3 a{
+    text-decoration: none;
+    color: inherit;
+}
+h3 a:hover {
+    text-decoration: underline;
+}
+.custom{
+    opacity: 60%;
+}
+.luisa{
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid #FFCFF8;
+}
+.about-luisa{ /*the start of about luisa wont stretch to match the top of the border*/
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10%;
+}
+.about-luisa h1{
+    flex-basis: 100%;
+    align-items: center;
+    background-color: #f8c8f39d;
+}
+.about-luisa p{
+    width: 50%;
+}
+    
+    .application-process>div{
+        position: relative;
+        border: 1px solid #f8c8f3;
+        border-radius: 1rem;
+        padding: 1rem;
+        width: 80%;
+        margin: 4rem 4rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+    .application-process>div:before{
+        position: absolute;
+        content: '1';
+        padding:1rem 1.3rem;
+        border-radius: 4rem;
+        top: 1rem;
+        left: -4rem;
+        background-color: #FFCFF8;
+        color: #ffff;
+    }
+        .application-process>div:nth-child(2)::before{
+        content: '2';
+        }
+        .application-process>div:nth-child(3)::before{
+        content: '3';
+        }
+        .application-process>div:nth-child(4)::before{
+        content: '4';
+        }
+        .application-process>div:nth-child(5)::before{
+        content: '5';
+        }
+        .application-process img{
+            border: solid 2px #FFCFF8;
+            border-radius: 15%;
+            max-height: 10rem;
+            width: unset;
+        }
+
+
+/* grid */
+.options {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 45px 15px;
+    column-gap: 30px;
+    row-gap: 40px;
+    justify-content: center;
+    margin: 40px auto;
+  
+}
+
+/* boxes */
+.options > div {
+    background-color: #f8c9ed;
+    border-radius: 30px;
+    padding: 8px;
+    height: 255px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 20px 20px;
+}
+
+/* nail img */
+.options img {
+    width: 100%; /*some images have the black sliver on the side*/
+    height: 200px;
+    object-fit: cover;
+    border-radius: 23px;
+    grid-column: 1 / 3;
+    grid-row: 1;
+}
+
+/* Name */
+.options p:nth-of-type(1) {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    text-align: center;
+    margin: 0;
+    color: #ad79a0;
+    font-family: 'Italianno', cursive;
+    font-size: 19px;
+}
+
+/* $ */
+.options p:nth-of-type(2) {
+    grid-column: 1;
+    grid-row: 3;
+    margin: 0;
+    color: #ad79a0;
+    font-family: 'Italianno', cursive;
+    font-size: 18px;
+}
+
+/* + */
+.options p:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 3;
+    text-align: right;
+    margin: 0;
+    color: #ad79a0;
+    font-family: 'Italianno', cursive;
+    font-size: 20px;
+    padding-right: 15px;
+}
+    
+.services h4{
+    background-color: #C66BB9;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    border: 3px solid #f8c8f3;
+    color: #ffff;
+    font-weight: 200;
+}
+h4 a{
+    text-decoration: none; /*not reposding to code*/
+}
+h4 a:hover {
+    text-decoration: underline;
+    text-decoration: inherit
+}
+footer{ /*why wont the footer css work on pages other than the home/index?*/
+    background-color:#FFCFF8;
+    padding: 0 1rem 1rem;
+    .instagram{
+        width: 10rem;
+        height: auto;
+        display: flex;
+    }}
+    .info{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #ffff;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
