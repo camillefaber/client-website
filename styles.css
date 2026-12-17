@@ -239,7 +239,10 @@ h3 a:hover {
     font-size: 20px;
     padding-right: 15px;
 }
-    
+.services-image > img{
+    border: 1rem solid #f8c8f3;
+
+}
 .services h4{
     background-color: #C66BB9;
     padding: 15px;
@@ -253,10 +256,10 @@ h3 a:hover {
 }
 h4 a{
     text-decoration: none; /*not reposding to code*/
+    color: #ffff;
 }
 h4 a:hover {
     text-decoration: underline;
-    text-decoration: inherit
 }
 footer{ /*why wont the footer css work on pages other than the home/index?*/
     background-color:#FFCFF8;
