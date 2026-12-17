@@ -117,7 +117,10 @@ h3 a:hover {
   object-fit: cover;
   border: 8px solid #FFCFF8;
 }
-.about-luisa{ /*the start of about luisa wont stretch to match the top of the border*/
+.about-luisa{ /*the start of about luisa wont stretch to match the top of the border
+    Add width:calc(100% + 8px)
+    It's for that border on the image above. We had to do the same thing for the image with the thick border.
+    */
     display: flex;
     flex-wrap: wrap;
     gap: 10%;
@@ -199,7 +202,8 @@ h3 a:hover {
 
 /* nail img */
 .options img {
-    width: 100%; /*some images have the black sliver on the side*/
+    width: 100%; /*some images have the black sliver on the side. 
+    If you get a chance open the images in photoshop and crop it out. That will fix it.*/
     height: 200px;
     object-fit: cover;
     border-radius: 23px;
@@ -258,14 +262,17 @@ h4 a:hover {
     text-decoration: underline;
     text-decoration: inherit
 }
-footer{ /*why wont the footer css work on pages other than the home/index?*/
+footer{ /*why wont the footer css work on pages other than the home/index?
+Answer - On the pages it isn't working they don't have that info class. Just copy the footer from the index page and paste it on to all other pages. 
+    */
     background-color:#FFCFF8;
     padding: 0 1rem 1rem;
+}
     .instagram{
         width: 10rem;
         height: auto;
         display: flex;
-    }}
+    }
     .info{
         display: flex;
         justify-content: space-between;
