@@ -25,7 +25,7 @@ img{
     .logo{
         width: 10rem;
         height: auto;
-        margin-left: 20px
+        margin-left: 20px;
     }
     .top-pink{
         height: 60px;
@@ -45,7 +45,6 @@ img{
     display: flex;
     justify-self: flex-end;
     align-items: center;
-    margin-right: 3rem;
     justify-content: center;
 }
 .hamburger{
@@ -61,6 +60,10 @@ img{
 }
 .image img{
     border: 4px solid #FFCFF8;
+}
+.cart-page  .flex-container2{
+    position: static;
+
 }
 .flex-container2{
     height: 37;
@@ -84,7 +87,8 @@ nav a:hover{
 }
 .custom-img{
     background-image: url(images/customimg.png);
-    background-size: 102%;
+    background-size: cover;
+    background-position: center;
     text-align: center;
     padding: 5rem 0rem;
     border: 2rem solid #f8c8f3;
@@ -117,10 +121,8 @@ h3 a:hover {
   object-fit: cover;
   border: 8px solid #FFCFF8;
 }
-.about-luisa{ /*the start of about luisa wont stretch to match the top of the border
-    Add width:calc(100% + 8px)
-    It's for that border on the image above. We had to do the same thing for the image with the thick border.
-    */
+.about-luisa{ 
+   width:calc(100% + 8px); /*This matches the border to the same width as the picture above*/
     display: flex;
     flex-wrap: wrap;
     gap: 10%;
@@ -243,9 +245,12 @@ h3 a:hover {
     font-size: 20px;
     padding-right: 15px;
 }
-.services-image > img{
-    border: 1rem solid #f8c8f3;
-
+.services-image{
+    position: relative;
+    width: calc(100% - 8px);
+}
+.services-image img{
+    border: 4px solid #f8c8f3; 
 }
 .services h4{
     background-color: #C66BB9;
@@ -283,3 +288,67 @@ Answer - On the pages it isn't working they don't have that info class. Just cop
         color: #ffff;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
+/* Shopping Cart */
+
+.shopping-cart {
+    margin: 50px auto;
+    width: 80%;
+    text-align: center;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8c9ed;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 15px;
+    color: #ad79a0;
+}
+
+.cart-item button,
+.shopping-cart button {
+    background-color: #C66BB9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.options button {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: end;
+    background: none;
+    border: none;
+    color: #ad79a0;
+    font-size: 22px;
+    cursor: pointer;
+}
+@media (max-width:550px){
+h1{
+    font-size: 50px;
+}
+.logo{
+    width: 5rem;
+    height: auto;
+}
+.cart{
+    width: 1.5rem;
+}
+h2{
+    font-size: 25px;
+}
+.luisa{
+    width: 35%;
+    height: 35%;
+}
+.instagram{
+    width: 5rem;
+    height: auto;
+}
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+}}
